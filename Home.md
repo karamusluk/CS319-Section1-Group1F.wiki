@@ -12,7 +12,7 @@ We will implement a 2-Dimensions skill-based game called Tetfit. The game's main
 
 
 # Course Details
-CS 319 – Object Oriented Software Engineering 
-Term Project 
-Instructor: Bora Güngören 
-Section 1 – Team 1F
+CS 319 – Object Oriented Software Engineering    
+Term Project    
+Instructor: Bora Güngören   
+Section 1 – Team 1F   

@@ -7,8 +7,10 @@ We will implement a 2-Dimensions skill-based game called Tetfit. The game's main
 # Members
 
 * Irmak Akkuzuluoğlu
-* Mustafa Culban
+* Tibet Timur
 * Irmak Türköz
+* Mustafa Culban
+* Yasin Erdoğdu
 
 
 # Course Details

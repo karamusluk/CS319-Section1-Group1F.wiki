@@ -9,8 +9,8 @@ We will implement a 2-Dimensions skill-based game called Tetfit. The game's main
 * Irmak Akkuzuluoğlu
 * Mustafa Culban
 * Yasin Erdoğdu
-* Irmak Türköz
 * Tibet Timur
+* Irmak Türköz
 
 # Course Details
 CS 319 – Object Oriented Software Engineering    
